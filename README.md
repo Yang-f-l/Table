@@ -1,4 +1,4 @@
-# The result of the experiment.
+### Table A: The result of the experiment.
 
 
 | $d$ | $k$ | Runtime ($n=1000$) | Error ($n=1000$) | Runtime ($n=2000$) | Error ($n=2000$) |
